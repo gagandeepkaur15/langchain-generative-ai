@@ -5,3 +5,5 @@ langchain-groq
 python-dotenv
 ipykernel
 langchain-tavily
+wikipedia
+arxiv
